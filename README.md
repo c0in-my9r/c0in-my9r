@@ -1,26 +1,13 @@
-# Hi, I’m Justin “Jay” Clites
+# Hey, I’m Justin Clites. Most people call me Jay.
 
-I’m an independent AI builder focused on practical workflows, digital products, and original media.
+I like taking an everyday problem and seeing if I can build something that makes it easier. Lately that’s meant a tool for keeping track of what a store needs to reorder, a Roblox daycare that gets out of hand, and a cartoon about an apartment that charges for everything.
 
-I define the problem and requirements, guide AI-assisted development and production, review the results, and document both what works and what still needs verification. I’m especially interested in workflow automation, retail technology, and software support.
+I build with AI, and a lot of the work happens after the first draft. I try it on my phone, see what’s confusing or breaks, and work through what needs to change. I’m especially interested in retail tools, workflow automation, and the kind of software support that makes someone’s workday easier.
 
-## Selected work
+## Start here
 
-| Project | What it demonstrates |
-| --- | --- |
-| [StockSnap](https://github.com/c0in-my9r/stocksnap-showcase) | Turning a real operational problem into a simple, phone-first workflow and a testable product direction. |
-| [DEPRECIATION](https://github.com/c0in-my9r/depreciation-production) | Creative direction, repeatable production, caption tooling, quality review, and releasing finished work. |
-| [Tiny Terrors Daycare](https://github.com/c0in-my9r/tiny-terrors-showcase) | Interactive product thinking, mobile-first game design, state-management reasoning, and focused testing. |
+- [StockSnap](https://github.com/c0in-my9r/stocksnap-showcase) — I wanted to take a picture of an empty product box and get it onto a shared order list before I forgot about it. This case study shows how that workflow came together.
+- [DEPRECIATION](https://github.com/c0in-my9r/depreciation-production) — What if your apartment put everything behind a subscription? I turned that idea into an animated series. Here’s how I put the episodes together, along with some captions and a Python tool I used to check them.
+- [Tiny Terrors Daycare](https://github.com/c0in-my9r/tiny-terrors-showcase) — A Roblox game about trying to run a daycare when everything starts going sideways. The showcase includes my mobile playtest priorities and a small Luau example for updating game state.
 
-## How I work
-
-- Start with the person, task, and failure point—not the tool.
-- Reduce the idea to one understandable path that can be demonstrated.
-- Use AI as part of the build process while keeping human judgment, review, and accountability visible.
-- Separate prototypes, verified behavior, and released work so the status stays honest.
-- Document decisions and remaining risks so the next person can continue the work.
-
-## About these repositories
-
-These are intentionally limited portfolio showcases. They contain selected public artifacts, fictional demonstration data, and standalone technical samples—not customer information, employer details, credentials, or full private application and game repositories.
-
+Each showcase gives you a piece of the project you can actually look through, with fictional demo data where needed. I include what I tried, what worked so far, and what I’d test next.
