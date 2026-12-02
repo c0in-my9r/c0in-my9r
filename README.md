@@ -4,6 +4,8 @@ I like taking an everyday problem and seeing if I can build something that makes
 
 I build with AI, and a lot of the work happens after the first draft. I try it on my phone, see what’s confusing or breaks, and work through what needs to change. I’m especially interested in retail tools, workflow automation, and the kind of software support that makes someone’s workday easier.
 
+**[Visit my portfolio](https://jay-clites-work-archive.the-fi9der.chatgpt.site)**
+
 ## Start here
 
 - [StockSnap](https://github.com/c0in-my9r/stocksnap-showcase) — I wanted to take a picture of an empty product box and get it onto a shared order list before I forgot about it. This case study shows how that workflow came together.
